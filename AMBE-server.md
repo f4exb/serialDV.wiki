@@ -1,1 +1,1 @@
-Since v1.1.0 AMBE servers are supported. Simply use the IP and port address in the form &ltIP&gt:&ltport&gt in place of the physical device address. The switch to AMBE server is done as soon as a colon is present in the name.
+Since v1.1.0 AMBE servers are supported. Simply use the IP and port address in the form `IP:port` in place of the physical device address. The switch to AMBE server is done as soon as a colon (`:`) is present in the name.
